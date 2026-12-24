@@ -3,3 +3,4 @@ module.exports = {
       domains: ['github.githubassets.com'],
     },
   };
+  
